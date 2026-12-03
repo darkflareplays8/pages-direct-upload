@@ -8,6 +8,10 @@
   "bugs": {
     "url": "https://discord.gg/9K6pDBudNp"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/darkflareplays8/pages-direct-upload.git"
+  },
   "sideEffects": false,
   "main": "./dist/index.js",
   "module": "./dist/index.js",
