@@ -1,0 +1,51 @@
+{
+  "name": "pages-direct-upload",
+  "version": "0.2.0",
+  "description": "Edge-native client for deploying static files to Cloudflare Pages via Direct Upload. Runs on Workers, Node 20+, and anywhere fetch exists.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://docs.proflare.dev/npm/pages-direct-upload/",
+  "bugs": {
+    "url": "https://discord.gg/9K6pDBudNp"
+  },
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit"
+  },
+  "keywords": [
+    "cloudflare",
+    "pages",
+    "direct-upload",
+    "workers",
+    "deploy",
+    "edge"
+  ],
+  "dependencies": {
+    "@noble/hashes": "^2.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.2",
+    "hash-wasm": "^4.13.0",
+    "tsup": "^9.0.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
