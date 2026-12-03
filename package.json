@@ -1,6 +1,6 @@
 {
   "name": "pages-direct-upload",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Edge-native client for deploying static files to Cloudflare Pages via Direct Upload. Runs on Workers, Node 20+, and anywhere fetch exists.",
   "type": "module",
   "license": "MIT",
